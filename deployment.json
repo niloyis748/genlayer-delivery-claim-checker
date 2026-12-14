@@ -1,0 +1,13 @@
+{
+  "network": "GenLayer Studio testnet (Studionet, chain 61999)",
+  "deployer": "0x12b1C6c729fc1f8e387Dd5f06e7E415938920707",
+  "deploy_tx_hash": "0xc92a10eca9e6cbd66c0f1507cd73f7b2d99b2423178516e1cccff764694d942f",
+  "contract_address": "0xCa90eC826dA314c22d5C02aE464c3371290EB3B5",
+  "explorer_tx_url": "https://explorer-studio.genlayer.com/tx/0xc92a10eca9e6cbd66c0f1507cd73f7b2d99b2423178516e1cccff764694d942f",
+  "receipt_summary": {
+    "result": "1",
+    "recipient": "0xCa90eC826dA314c22d5C02aE464c3371290EB3B5",
+    "to_address": "0xCa90eC826dA314c22d5C02aE464c3371290EB3B5",
+    "hash": "0xc92a10eca9e6cbd66c0f1507cd73f7b2d99b2423178516e1cccff764694d942f"
+  }
+}
